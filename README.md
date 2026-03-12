@@ -1,5 +1,5 @@
 # Epson Connect Setup Guide – Step-by-Step Printer Setup
-The Epson Connect Setup Guide helps users configure their Epson printers for remote and wireless printing. With epson connect printer setup, you can print documents, photos, and emails from smartphones, tablets, or computers. This feature allows you to access your printer from almost anywhere using Epson’s cloud-based services.
+The <a href="https://github.com/epsonprintersdrivers/epson-connect-setup-guide/">Epson Connect Setup Guide</a> helps users configure their Epson printers for remote and wireless printing. With epson connect printer setup, you can print documents, photos, and emails from smartphones, tablets, or computers. This feature allows you to access your printer from almost anywhere using Epson’s cloud-based services.
 
 <h2>Step 1: Prepare Your Epson Printer</h2>
 
